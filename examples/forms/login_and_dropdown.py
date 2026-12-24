@@ -1,3 +1,4 @@
+import os
 import time
 
 from selenium import webdriver
@@ -10,9 +11,9 @@ driver.maximize_window()
 print(driver.title)
 print(driver.current_url)
 
-driver.find_element(By.XPATH, "//input[@id='username']").send_keys("contact@rahulshettyacademy.com")
+driver.find_element(By.XPATH, "//input[@id='username']").send_keys(os.environ["SELENIUM_DEMO_USERNAME"])
 # 5 seconds is max time out.. 2 seconds (3 seconds save)
-driver.find_element(By.XPATH, "//input[@id='password']").send_keys("123456")
+driver.find_element(By.XPATH, "//input[@id='password']").send_keys(os.environ["SELENIUM_DEMO_PASSWORD"])
 driver.find_element(By.XPATH, "//div[@class='form-check-inline']//label[1]//span[2]").click()
 driver.find_element(By.XPATH, "//input[@id='signInBtn']")
 
