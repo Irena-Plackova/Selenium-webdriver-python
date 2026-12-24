@@ -1,52 +1,36 @@
 # Selenium WebDriver – Python
 
-Výukové příklady automatizace webového prohlížeče v Pythonu s knihovnou Selenium. Projekt zachovává původní praktická cvičení z webového testování a poznámky z učení.
+Sbírka výukových scénářů automatizovaného webového testování pomocí Selenium WebDriver a Pythonu. Obsahuje samostatná cvičení a postupně rozpracované ukázky.
 
-## Struktura
+## Přehled testovaných oblastí
 
-| Složka | Obsah |
+| Oblast | Co obsahují původní scénáře |
 | --- | --- |
-| [examples/basics](examples/basics/) | Spuštění a navigace prohlížeče, základní metody WebDriveru. |
-| [examples/locators](examples/locators/) | CSS selektory, XPath, formuláře, checkboxy a ovládací prvky. |
-| [examples/forms](examples/forms/) | Přihlášení, výběr v dropdownu a cvičení obnovy hesla. |
-| [examples/waits](examples/waits/) | Čekání, explicitní a implicitní wait, košík v tréninkové aplikaci. |
-| [examples/drafts](examples/drafts/) | Původní nedokončené příklady akcí, oken a rámců. |
-| [assets](assets/) | Původní screenshot. |
+| Navigace prohlížeče | Otevření stránky, kontrola titulku a URL, přechod zpět a vpřed, obnovení stránky. |
+| Lokátory | Práce s XPath, CSS selektory, ID, názvem prvku a textem odkazu. |
+| Formuláře | Vyplnění polí, checkboxy, výběr hodnoty v seznamu, odeslání a kontrola potvrzovací hlášky. |
+| Přihlašovací formulář | Interakce s přihlašovacími poli, volbou uživatelského režimu a výběrovým seznamem. |
+| Obnova hesla | Ukázka práce s formulářem pro obnovu hesla, bez uložených přístupových údajů. |
+| Ovládací prvky | Výběr checkboxu a ověření jeho stavu. |
+| Čekání | Implicitní a explicitní čekání na prvky a zobrazení výsledné hlášky. |
+| Nákupní košík | Vyhledání položek, ověření jejich počtu, přidání do košíku a práce se slevovým kódem. |
 
-## Příprava prostředí
+## Uspořádání projektu
 
-Vyžaduje Python 3, nainstalovaný Chrome a kompatibilní WebDriver.
+- [examples/basics](examples/basics/) – základy WebDriveru a navigace
+- [examples/locators](examples/locators/) – lokátory a ovládací prvky
+- [examples/forms](examples/forms/) – formuláře a přihlášení
+- [examples/waits](examples/waits/) – čekání a interakce s košíkem
+- [examples/drafts](examples/drafts/) – nedokončené ukázky akcí, oken a rámců
+- [assets](assets/) – původní screenshot
 
-```bash
-python -m venv .venv
-python -m pip install -r requirements.txt
-```
+## Technologie
 
-Příkazy spouštějte z kořenové složky repozitáře po aktivaci virtuálního prostředí (`.venv`).
+Python · Selenium WebDriver · XPath · CSS selektory
 
-```bash
-python examples/basics/browser_navigation.py
-python examples/locators/ui_controls.py
-```
+## Stav
 
-Jednotlivé příklady jsou samostatné skripty, nikoli ucelený pytest framework. Některé původní lekce zůstávají rozpracované, včetně prázdného souboru s příkladem rámců.
-
-## Testovací účty
-
-Přihlašovací příklady používají lokální proměnné prostředí:
-
-| Proměnná | Význam |
-| --- | --- |
-| `SELENIUM_DEMO_USERNAME` | Vyhrazené přihlašovací jméno pro výukový formulář. |
-| `SELENIUM_DEMO_PASSWORD` | Heslo vyhrazeného testovacího účtu. |
-| `SELENIUM_RESET_EMAIL` | E-mail vlastního testovacího účtu pro obnovu hesla. |
-| `SELENIUM_RESET_PASSWORD` | Testovací nové heslo zadané při obnově hesla. |
-
-Tyto proměnné nastavte pouze lokálně. Obnovu hesla spusťte výhradně v odděleném testovacím prostředí, kde máte oprávnění změnit daný účet. Necommitujte přístupové údaje do Gitu.
-
-## Kontrola projektu
-
-GitHub Actions provádí pouze kontrolu syntaxe Pythonu; neotevírá webový prohlížeč a neprovádí přihlášení ani změny účtů. Živé scénáře mohou záviset na změnách výukové aplikace a zde nebyly spuštěny.
+Jde o archiv vlastních praktických cvičení. Všechny původní scénáře včetně nedokončených ukázek jsou zachovány. Projekt nemá nastavené automatické spouštění testů. Přihlašovací údaje nejsou součástí aktuálních skriptů.
 
 ## Zachované původní soubory
 
@@ -66,5 +50,3 @@ GitHub Actions provádí pouze kontrolu syntaxe Pythonu; neotevírá webový pro
 | `childWindowGit.py` | `examples/drafts/child_window.py` |
 | `frames demo, rámeček Git.py` | `examples/drafts/frames_demo.py` |
 | `screen.png` | `assets/screen.png` |
-
-Pokud byly dříve zveřejněny skutečné přístupové údaje, změňte nebo zneplatněte je. Původní historie Git zůstává zachována.
