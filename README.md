@@ -2,6 +2,9 @@
 
 Sbírka výukových scénářů automatizovaného webového testování pomocí Selenium WebDriver a Pythonu. Obsahuje samostatná cvičení a postupně rozpracované ukázky.
 
+> **Kde začít**  
+> [Spuštění prohlížeče](examples/basics/browser_start.py) → [navigace](examples/basics/browser_navigation.py). Projdi příkazy v pořadí, v jakém je prohlížeč provede.
+
 ## Přehled testovaných oblastí
 
 | Oblast | Co obsahují původní scénáře |
